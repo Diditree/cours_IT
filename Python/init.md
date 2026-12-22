@@ -103,6 +103,33 @@ for number in numberss:
 ```
 
 
+### Exemple de code
+
+```python
+servers = ["SRV-WEB", "SRV-AD", "SRV-DNS"]
+states = ["actif", "inactif", "actif"]
+
+for i in range(len(servers)):
+    print(f"Le serveur {servers[i]} est en cours de vérification")
+    if states[i] == "actif":
+        print("Serveur opérationnel")
+    else:
+        print("Serveur indisponible")
+```
+    
+```python
+servers = ["SRV-WEB", "SRV-AD", "SRV-DNS"]
+states = ["actif", "inactif", "actif"]
+
+for server, state in zip(servers, states):
+    print(f"Le serveur {server} est en cours de vérification")
+    if state == "actif":
+        print("Serveur opérationnel")
+    else:
+        print("Serveur indisponible")
+
+```
+
 __Enumerate__ (ForEach)  
 Si on veut l'index et sa valeur:
 ```python
